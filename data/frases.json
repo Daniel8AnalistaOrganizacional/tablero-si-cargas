@@ -1,364 +1,54 @@
 {
   "Directivo": [
-    {
-      "accion": "Decisión, aprobación y firma",
-      "frases": [
-        "Firmar resoluciones.",
-        "Aprobar estudios de prefactibilidad o de factibilidad.",
-        "Revisar el documento y dar el visto bueno para la firma."
-      ]
-    },
-    {
-      "accion": "Análisis jurídico",
-      "frases": [
-        "Revisar y aprobar el aviso del acto administrativo.",
-        "Suscribir el acto administrativo y dejar observaciones para ajuste.",
-        "Revisar la minuta de contestación de la acción de tutela."
-      ]
-    },
-    {
-      "accion": "Verificación y seguimiento",
-      "frases": [
-        "Revisar los informes de ejecución.",
-        "Dirigir la planeación de la auditoría con los resultados de la auditoría anterior.",
-        "Hacer seguimiento al cumplimiento de los convenios y de los proyectos de inversión."
-      ]
-    },
-    {
-      "accion": "Redacción y proyección",
-      "frases": [
-        "Proyectar la respuesta a los requerimientos asignados al despacho.",
-        "Firmar el documento.",
-        "Dar respuesta a los correos asignados y finalizar el texto."
-      ]
-    },
-    {
-      "accion": "Estructuración contractual",
-      "frases": [
-        "Monitorear la ejecución del contrato o del convenio.",
-        "Perfeccionar el contrato.",
-        "Legalizar el contrato."
-      ]
-    },
-    {
-      "accion": "Análisis financiero",
-      "frases": [
-        "Reconocer la información contable en el sistema financiero.",
-        "Revisar la factura electrónica.",
-        "Conciliar la información financiera con el reporte de cada dependencia."
-      ]
-    },
-    {
-      "accion": "Análisis técnico",
-      "frases": [
-        "Estructurar el análisis de sector.",
-        "Formular los proyectos de inversión en mesas de trabajo.",
-        "Expedir y enviar el memorando de traslado al área competente."
-      ]
-    },
-    {
-      "accion": "Coordinación y reuniones",
-      "frases": [
-        "Realizar el comité operativo o técnico.",
-        "Adelantar las reuniones previas.",
-        "Gestionar la secretaría técnica del comité directivo."
-      ]
-    },
-    {
-      "accion": "Atención al usuario",
-      "frases": [
-        "Diligenciar el formato de observaciones de la queja.",
-        "Enviar al peticionario el oficio aprobado y firmado.",
-        "Revisar y ajustar los proyectos de resolución y las respuestas a peticiones."
-      ]
-    },
-    {
-      "accion": "Análisis de planeación",
-      "frases": [
-        "Iniciar la alianza estratégica.",
-        "Realizar mesas de trabajo para formular las metas del plan de desarrollo.",
-        "Evaluar los programas, las estrategias y las políticas, y presentar el lineamiento al comité."
-      ]
-    }
+    {"accion": "Decisión, aprobación y firma", "frases": ["Firmar resoluciones.", "Aprobar estudios de prefactibilidad o de factibilidad.", "Revisar el documento y dar el visto bueno para la firma."]},
+    {"accion": "Análisis jurídico", "frases": ["Revisar y aprobar el aviso del acto administrativo.", "Suscribir el acto administrativo y dejar observaciones para ajuste.", "Revisar la minuta de contestación de la acción de tutela."]},
+    {"accion": "Verificación y seguimiento", "frases": ["Revisar los informes de ejecución.", "Dirigir la planeación de la auditoría con los resultados de la auditoría anterior.", "Hacer seguimiento al cumplimiento de los convenios y de los proyectos de inversión."]},
+    {"accion": "Redacción y proyección", "frases": ["Proyectar la respuesta a los requerimientos asignados al despacho.", "Firmar el documento.", "Dar respuesta a los correos asignados y finalizar el texto."]},
+    {"accion": "Estructuración contractual", "frases": ["Monitorear la ejecución del contrato o del convenio.", "Perfeccionar el contrato.", "Legalizar el contrato."]},
+    {"accion": "Análisis técnico", "frases": ["Estructurar el análisis de sector.", "Formular los proyectos de inversión en mesas de trabajo.", "Expedir y enviar el memorando de traslado al área competente."]},
+    {"accion": "Coordinación y reuniones", "frases": ["Realizar el comité operativo o técnico.", "Adelantar las reuniones previas.", "Gestionar la secretaría técnica del comité directivo."]},
+    {"accion": "Análisis de planeación", "frases": ["Iniciar la alianza estratégica.", "Realizar mesas de trabajo para formular las metas del plan de desarrollo.", "Evaluar los programas, las estrategias y las políticas, y presentar el lineamiento al comité."]}
   ],
   "Asesor": [
-    {
-      "accion": "Análisis técnico",
-      "frases": [
-        "Proponer y realizar ajustes en los documentos que soportan los estudios.",
-        "Prestar asistencia técnica en la ejecución y en el reporte de avance.",
-        "Analizar el problema, las causas, los objetivos y las alternativas."
-      ]
-    },
-    {
-      "accion": "Redacción y proyección",
-      "frases": [
-        "Emitir conceptos técnicos sobre proyectos de ley de competencia de la entidad.",
-        "Preparar los informes con las conclusiones y los acuerdos del apoyo solicitado.",
-        "Revisar las respuestas que firma el director."
-      ]
-    },
-    {
-      "accion": "Análisis jurídico",
-      "frases": [
-        "Proponer el proyecto normativo y el documento técnico.",
-        "Elaborar conceptos jurídicos.",
-        "Revisar los actos administrativos que emiten las áreas misionales."
-      ]
-    },
-    {
-      "accion": "Conceptos para las reuniones",
-      "frases": [
-        "Preparar lo que corresponde a las reuniones del despacho.",
-        "Asistir al comité por delegación del director.",
-        "Asistir en representación de la entidad a reuniones, consejos y comités."
-      ]
-    },
-    {
-      "accion": "Verificación y seguimiento",
-      "frases": [
-        "Revisar la minuta de modificación del contrato o del convenio.",
-        "Realizar el seguimiento a la gestión territorial.",
-        "Verificar que la minuta corresponda a lo solicitado y a lo aprobado en el comité."
-      ]
-    },
-    {
-      "accion": "Análisis de política",
-      "frases": [
-        "Asesorar a la dirección en el proceso de provisión de los cargos.",
-        "Orientar y diseñar estrategias conforme a las políticas y a los objetivos de la entidad.",
-        "Asesorar al director en la coordinación y la comunicación con otras entidades."
-      ]
-    },
-    {
-      "accion": "Análisis financiero",
-      "frases": [
-        "Asesorar la construcción de proyectos de ley del sector.",
-        "Prestar asistencia técnica sobre la aplicación de la normatividad.",
-        "Aportar elementos de juicio sobre los riesgos y las fallas del sector."
-      ]
-    },
-    {
-      "accion": "Estructuración contractual",
-      "frases": [
-        "Preparar y asistir al comité de contratación por delegación del director.",
-        "Cargar los documentos de ejecución del contrato en la plataforma de contratación.",
-        "Revisar las adiciones, prórrogas, suspensiones, terminaciones y liquidaciones."
-      ]
-    },
-    {
-      "accion": "Decisión y firma",
-      "frases": [
-        "Revisar y aprobar el documento del área jurídica.",
-        "Aprobar la aceptación de la oferta o el acto que declara desierto el proceso.",
-        "Revisar la estructura de los procesos de selección para la aprobación del secretario."
-      ]
-    },
-    {
-      "accion": "Atención al usuario",
-      "frases": [
-        "Atender a usuarios internos y externos, de forma presencial o telefónica.",
-        "Responder las peticiones, quejas y reclamos.",
-        "Brindar la respuesta inicial cuando el asunto no debe remitirse a otra dependencia."
-      ]
-    }
+    {"accion": "Análisis técnico", "frases": ["Proponer y realizar ajustes en los documentos que soportan los estudios.", "Prestar asistencia técnica en la ejecución y en el reporte de avance.", "Analizar el problema, las causas, los objetivos y las alternativas."]},
+    {"accion": "Redacción y proyección", "frases": ["Emitir conceptos técnicos sobre proyectos de ley de competencia de la entidad.", "Preparar los informes con las conclusiones y los acuerdos del apoyo solicitado.", "Revisar las respuestas que firma el director."]},
+    {"accion": "Análisis jurídico", "frases": ["Proponer el proyecto normativo y el documento técnico.", "Elaborar conceptos jurídicos.", "Revisar los actos administrativos que emiten las áreas misionales."]},
+    {"accion": "Conceptos para las reuniones", "frases": ["Preparar lo que corresponde a las reuniones del despacho.", "Asistir al comité por delegación del director.", "Asistir en representación de la entidad a reuniones, consejos y comités."]},
+    {"accion": "Verificación y seguimiento", "frases": ["Revisar la minuta de modificación del contrato o del convenio.", "Realizar el seguimiento a la gestión territorial.", "Verificar que la minuta corresponda a lo solicitado y a lo aprobado en el comité."]},
+    {"accion": "Análisis de política", "frases": ["Asesorar a la dirección en el proceso de provisión de los cargos.", "Orientar y diseñar estrategias conforme a las políticas y a los objetivos de la entidad.", "Asesorar al director en la coordinación y la comunicación con otras entidades."]},
+    {"accion": "Análisis financiero", "frases": ["Asesorar la construcción de proyectos de ley del sector.", "Prestar asistencia técnica sobre la aplicación de la normatividad.", "Aportar elementos de juicio sobre los riesgos y las fallas del sector."]},
+    {"accion": "Estructuración contractual", "frases": ["Preparar y asistir al comité de contratación por delegación del director.", "Cargar los documentos de ejecución del contrato en la plataforma de contratación.", "Revisar las adiciones, prórrogas, suspensiones, terminaciones y liquidaciones."]},
+    {"accion": "Decisión y firma", "frases": ["Revisar y aprobar el documento del área jurídica.", "Aprobar la aceptación de la oferta o el acto que declara desierto el proceso.", "Revisar la estructura de los procesos de selección para la aprobación del secretario."]},
+    {"accion": "Atención al usuario", "frases": ["Atender a usuarios internos y externos, de forma presencial o telefónica.", "Responder las peticiones, quejas y reclamos.", "Brindar la respuesta inicial cuando el asunto no debe remitirse a otra dependencia."]}
   ],
   "Profesional": [
-    {
-      "accion": "Verificación y seguimiento",
-      "frases": [
-        "Revisar los informes de ejecución.",
-        "Diligenciar la ficha de supervisión.",
-        "Verificar el reporte de asistencia y la documentación."
-      ]
-    },
-    {
-      "accion": "Análisis técnico",
-      "frases": [
-        "Caracterizar los grupos que se van a atender.",
-        "Revisar la formulación del indicador de gestión del proceso.",
-        "Analizar y verificar los soportes documentales e informar los resultados."
-      ]
-    },
-    {
-      "accion": "Análisis jurídico",
-      "frases": [
-        "Proyectar la respuesta a los derechos de petición.",
-        "Revisar el acto administrativo.",
-        "Proyectar el auto que corresponde al asunto."
-      ]
-    },
-    {
-      "accion": "Análisis financiero",
-      "frases": [
-        "Realizar el balance del proceso misional.",
-        "Realizar el estudio financiero.",
-        "Controlar la ejecución de los recursos y comunicar el avance."
-      ]
-    },
-    {
-      "accion": "Redacción y proyección",
-      "frases": [
-        "Proyectar documentos, oficios e informes del área.",
-        "Elaborar el estudio de precios de referencia del mercado.",
-        "Elaborar los estudios y documentos previos de la contratación."
-      ]
-    },
-    {
-      "accion": "Estructuración contractual",
-      "frases": [
-        "Monitorear la ejecución del contrato o del convenio.",
-        "Iniciar el proceso contractual según la modalidad de selección.",
-        "Estructurar el estudio previo y los demás documentos, y hacer el control de legalidad."
-      ]
-    },
-    {
-      "accion": "Análisis de política",
-      "frases": [
-        "Asesorar y acompañar la cualificación de los servicios y de los procesos de atención.",
-        "Diseñar y aplicar la estrategia.",
-        "Formular estrategias, acciones y programas para cumplir las metas del plan."
-      ]
-    },
-    {
-      "accion": "Construcción de matrices e indicadores",
-      "frases": [
-        "Generar el reporte de asistencia.",
-        "Recibir y organizar la base de datos del servicio.",
-        "Generar reportes y resolver el caso con la información ya registrada."
-      ]
-    },
-    {
-      "accion": "Operación de sistemas",
-      "frases": [
-        "Registrar la actuación en el sistema de información de la entidad.",
-        "Aceptar los términos de acceso al aplicativo.",
-        "Registrar la novedad de personal y organizar los grupos en la plataforma de formación."
-      ]
-    },
-    {
-      "accion": "Coordinación",
-      "frases": [
-        "Participar en las reuniones internas del grupo de trabajo.",
-        "Realizar la programación mensual de eventos.",
-        "Liderar los procesos de concertación y validar la solicitud de servicio."
-      ]
-    },
-    {
-      "accion": "Construcción de piezas e infografía",
-      "frases": [
-        "Elaborar y publicar la citación en la página de la entidad.",
-        "Crear y difundir contenidos.",
-        "Acompañar la producción y la recepción de contenidos."
-      ]
-    },
-    {
-      "accion": "Diligencia logística",
-      "frases": [
-        "Entregar, verificar y recibir bienes.",
-        "Coordinar el transporte.",
-        "Elaborar el informe de comisión o de desplazamiento."
-      ]
-    }
+    {"accion": "Verificación y seguimiento", "frases": ["Revisar los informes de ejecución.", "Diligenciar la ficha de supervisión.", "Verificar el reporte de asistencia y la documentación."]},
+    {"accion": "Análisis técnico", "frases": ["Caracterizar los grupos que se van a atender.", "Revisar la formulación del indicador de gestión del proceso.", "Analizar y verificar los soportes documentales e informar los resultados."]},
+    {"accion": "Análisis jurídico", "frases": ["Proyectar la respuesta a los derechos de petición.", "Revisar el acto administrativo.", "Proyectar el auto que corresponde al asunto."]},
+    {"accion": "Análisis financiero", "frases": ["Realizar el balance del proceso misional.", "Realizar el estudio financiero.", "Controlar la ejecución de los recursos y comunicar el avance."]},
+    {"accion": "Redacción y proyección", "frases": ["Proyectar documentos, oficios e informes del área.", "Elaborar el estudio de precios de referencia del mercado.", "Elaborar los estudios y documentos previos de la contratación."]},
+    {"accion": "Estructuración contractual", "frases": ["Monitorear la ejecución del contrato o del convenio.", "Iniciar el proceso contractual según la modalidad de selección.", "Estructurar el estudio previo y los demás documentos, y hacer el control de legalidad."]},
+    {"accion": "Análisis de política", "frases": ["Asesorar y acompañar la cualificación de los servicios y de los procesos de atención.", "Diseñar y aplicar la estrategia.", "Formular estrategias, acciones y programas para cumplir las metas del plan."]},
+    {"accion": "Construcción de matrices e indicadores", "frases": ["Generar el reporte de asistencia.", "Recibir y organizar la base de datos del servicio.", "Generar reportes y resolver el caso con la información ya registrada."]},
+    {"accion": "Operación de sistemas", "frases": ["Registrar la actuación en el sistema de información de la entidad.", "Aceptar los términos de acceso al aplicativo.", "Registrar la novedad de personal y organizar los grupos en la plataforma de formación."]},
+    {"accion": "Coordinación", "frases": ["Participar en las reuniones internas del grupo de trabajo.", "Realizar la programación mensual de eventos.", "Liderar los procesos de concertación y validar la solicitud de servicio."]},
+    {"accion": "Construcción de piezas e infografía", "frases": ["Elaborar y publicar la citación en la página de la entidad.", "Crear y difundir contenidos.", "Acompañar la producción y la recepción de contenidos."]},
+    {"accion": "Diligencia logística", "frases": ["Entregar, verificar y recibir bienes.", "Coordinar el transporte.", "Elaborar el informe de comisión o de desplazamiento."]}
   ],
   "Técnico": [
-    {
-      "accion": "Diligencia de archivo y agenda",
-      "frases": [
-        "Solicitar y devolver el traslado del documento.",
-        "Recibir, distribuir, clasificar, digitalizar y custodiar los documentos del expediente.",
-        "Apoyar la gestión documental de los proyectos."
-      ]
-    },
-    {
-      "accion": "Verificación y seguimiento",
-      "frases": [
-        "Revisar los informes de ejecución.",
-        "Hacer el seguimiento periódico a los valores recaudados y a los canales de recaudo.",
-        "Recibir, ordenar, foliar y archivar los actos administrativos."
-      ]
-    },
-    {
-      "accion": "Construcción de matrices",
-      "frases": [
-        "Generar el reporte de asistencia.",
-        "Archivar los documentos de acuerdo con las tablas de retención.",
-        "Procesar la información de la dependencia y actualizar las bases de datos."
-      ]
-    },
-    {
-      "accion": "Redacción y proyección",
-      "frases": [
-        "Crear el borrador en el sistema de gestión documental, con el formato de la solicitud.",
-        "Organizar, perforar y legajar los documentos del expediente.",
-        "Elaborar estudios y documentos de apoyo administrativo o técnico."
-      ]
-    },
-    {
-      "accion": "Diligencia logística",
-      "frases": [
-        "Realizar el inventario de material.",
-        "Realizar el mantenimiento solicitado.",
-        "Entregar, verificar y recibir bienes."
-      ]
-    },
-    {
-      "accion": "Análisis técnico",
-      "frases": [
-        "Caracterizar los grupos que se van a atender.",
-        "Revisar si ya existe una solución registrada para el incidente.",
-        "Analizar la solicitud para identificar si la falla está en el funcionamiento del servicio."
-      ]
-    },
-    {
-      "accion": "Piezas e infografía",
-      "frases": [
-        "Crear y difundir contenidos.",
-        "Acompañar la producción y la recepción de contenidos.",
-        "Realizar la pieza gráfica y expedir el certificado de publicación."
-      ]
-    }
+    {"accion": "Diligencia de archivo y agenda", "frases": ["Solicitar y devolver el traslado del documento.", "Recibir, distribuir, clasificar, digitalizar y custodiar los documentos del expediente.", "Apoyar la gestión documental de los proyectos."]},
+    {"accion": "Verificación y seguimiento", "frases": ["Revisar los informes de ejecución.", "Hacer el seguimiento periódico a los valores recaudados y a los canales de recaudo.", "Recibir, ordenar, foliar y archivar los actos administrativos."]},
+    {"accion": "Construcción de matrices", "frases": ["Generar el reporte de asistencia.", "Archivar los documentos de acuerdo con las tablas de retención.", "Procesar la información de la dependencia y actualizar las bases de datos."]},
+    {"accion": "Redacción y proyección", "frases": ["Crear el borrador en el sistema de gestión documental, con el formato de la solicitud.", "Organizar, perforar y legajar los documentos del expediente.", "Elaborar estudios y documentos de apoyo administrativo o técnico."]},
+    {"accion": "Diligencia logística", "frases": ["Realizar el inventario de material.", "Realizar el mantenimiento solicitado.", "Entregar, verificar y recibir bienes."]},
+    {"accion": "Análisis técnico", "frases": ["Caracterizar los grupos que se van a atender.", "Revisar si ya existe una solución registrada para el incidente.", "Analizar la solicitud para identificar si la falla está en el funcionamiento del servicio."]},
+    {"accion": "Piezas e infografía", "frases": ["Crear y difundir contenidos.", "Acompañar la producción y la recepción de contenidos.", "Realizar la pieza gráfica y expedir el certificado de publicación."]}
   ],
   "Asistencial": [
-    {
-      "accion": "Diligencia logística",
-      "frases": [
-        "Realizar la limpieza y la desinfección de las instalaciones.",
-        "Transportar al personal de las dependencias.",
-        "Conducir el vehículo asignado y hacer el mantenimiento locativo."
-      ]
-    },
-    {
-      "accion": "Diligencia de archivo y agenda",
-      "frases": [
-        "Prestar el servicio de transporte en el día y la hora programados.",
-        "Clasificar la documentación y conformar los expedientes.",
-        "Organizar la agenda de reuniones, desplazamientos y compromisos del despacho."
-      ]
-    },
-    {
-      "accion": "Redacción y proyección",
-      "frases": [
-        "Confrontar los documentos físicos contra la planilla de entrega.",
-        "Crear el borrador en el sistema de gestión documental, con el formato de cada solicitud.",
-        "Elaborar, clasificar y conservar los documentos del archivo."
-      ]
-    },
-    {
-      "accion": "Verificación y seguimiento",
-      "frases": [
-        "Conformar el expediente y verificar que traiga la documentación necesaria.",
-        "Verificar el expediente electrónico.",
-        "Revisar el correo del despacho, gestionar la sala y las citaciones."
-      ]
-    },
-    {
-      "accion": "Atención y orientación",
-      "frases": [
-        "Atender al público según el protocolo.",
-        "Atender al usuario interno y externo.",
-        "Gestionar y responder las peticiones, quejas y reclamos de la dependencia."
-      ]
-    }
+    {"accion": "Diligencia logística", "frases": ["Realizar la limpieza y la desinfección de las instalaciones.", "Transportar al personal de las dependencias.", "Conducir el vehículo asignado y hacer el mantenimiento locativo."]},
+    {"accion": "Diligencia de archivo y agenda", "frases": ["Prestar el servicio de transporte en el día y la hora programados.", "Clasificar la documentación y conformar los expedientes.", "Organizar la agenda de reuniones, desplazamientos y compromisos del despacho."]},
+    {"accion": "Redacción y proyección", "frases": ["Confrontar los documentos físicos contra la planilla de entrega.", "Crear el borrador en el sistema de gestión documental, con el formato de cada solicitud.", "Elaborar, clasificar y conservar los documentos del archivo."]},
+    {"accion": "Verificación y seguimiento", "frases": ["Conformar el expediente y verificar que traiga la documentación necesaria.", "Verificar el expediente electrónico.", "Revisar el correo del despacho, gestionar la sala y las citaciones."]},
+    {"accion": "Atención y orientación", "frases": ["Atender al público según el protocolo.", "Atender al usuario interno y externo.", "Gestionar y responder las peticiones, quejas y reclamos de la dependencia."]}
   ]
 }
