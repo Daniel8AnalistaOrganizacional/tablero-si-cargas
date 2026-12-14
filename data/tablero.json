@@ -7,21 +7,21 @@
       "partes": [
         {
           "nombre": "Preparación que podría ser asumida por la Super Inteligencia",
-          "horas": 55,
+          "horas": 50,
           "grupo": "si"
         },
         {
           "nombre": "Decisión que permanece en el directivo",
-          "horas": 18,
+          "horas": 16,
           "grupo": "servidor"
         },
         {
-          "nombre": "Horas que no hacen parte de las diez actividades de este nivel",
-          "horas": 27,
+          "nombre": "Horas que no hacen parte de las ocho actividades de este nivel",
+          "horas": 34,
           "grupo": "fuera"
         }
       ],
-      "conclusion": "El directivo conserva la firma. De cada 100 horas de la muestra del levantamiento de cargas, 55 son preparación y podrían ser asumidas por la Super Inteligencia. 18 son la decisión y permanecen en el cargo. 27 no hacen parte de las diez actividades de este nivel. Con ese apoyo, más trámites caben en menos cargos directivos. Dejan de pagarse la planta y los contratos que solo organizan la información. El empleo directivo no cuesta solo la asignación básica: también prima, vacaciones, cesantías, intereses, bonificaciones y aportes a salud y pensión. La superinteligencia no causa esos pagos."
+      "conclusion": "El directivo conserva la firma. De cada 100 horas de la muestra del levantamiento de cargas, 50 son preparación y podrían ser asumidas por la Super Inteligencia. 16 son la decisión y permanecen en el cargo. 34 no hacen parte de las ocho actividades de este nivel. En esas 34 están, entre otras, reconocer la información contable, revisar la factura, conciliar el reporte y diligenciar el formato de la queja: las matrices las anotaron en el directivo, pero el mismo registro las deja en el procedimiento de otro nivel o dice que intervienen profesionales. Con ese apoyo, más trámites caben en menos cargos directivos. Dejan de pagarse la planta y los contratos que solo organizan la información. El empleo directivo no cuesta solo la asignación básica: también prima, vacaciones, cesantías, intereses, bonificaciones y aportes a salud y pensión. La superinteligencia no causa esos pagos."
     },
     {
       "nombre": "Asesor",
@@ -114,313 +114,47 @@
     }
   ],
   "actividades": [
-    {
-      "nivel": "Directivo",
-      "accion": "Decisión, aprobación y firma",
-      "dedicacion": 0.182,
-      "importancia": 0.279,
-      "magnitud": "Ayudar al máximo"
-    },
-    {
-      "nivel": "Directivo",
-      "accion": "Análisis jurídico",
-      "dedicacion": 0.124,
-      "importancia": 0.189,
-      "magnitud": "Ayudar al máximo"
-    },
-    {
-      "nivel": "Directivo",
-      "accion": "Verificación y seguimiento",
-      "dedicacion": 0.105,
-      "importancia": 0.096,
-      "magnitud": "Ayudar al máximo"
-    },
-    {
-      "nivel": "Directivo",
-      "accion": "Redacción y proyección",
-      "dedicacion": 0.089,
-      "importancia": 0.081,
-      "magnitud": "Ayudar al máximo"
-    },
-    {
-      "nivel": "Directivo",
-      "accion": "Estructuración contractual",
-      "dedicacion": 0.071,
-      "importancia": 0.087,
-      "magnitud": "Ayudar al máximo"
-    },
-    {
-      "nivel": "Directivo",
-      "accion": "Análisis financiero",
-      "dedicacion": 0.041,
-      "importancia": 0.05,
-      "magnitud": "Ayudar al máximo"
-    },
-    {
-      "nivel": "Directivo",
-      "accion": "Análisis técnico",
-      "dedicacion": 0.037,
-      "importancia": 0.045,
-      "magnitud": "Ayudar al máximo"
-    },
-    {
-      "nivel": "Directivo",
-      "accion": "Coordinación y reuniones",
-      "dedicacion": 0.031,
-      "importancia": 0.028,
-      "magnitud": "Ayudar"
-    },
-    {
-      "nivel": "Directivo",
-      "accion": "Atención al usuario",
-      "dedicacion": 0.028,
-      "importancia": 0.017,
-      "magnitud": "Ayudar"
-    },
-    {
-      "nivel": "Directivo",
-      "accion": "Análisis de planeación",
-      "dedicacion": 0.023,
-      "importancia": 0.036,
-      "magnitud": "Ayudar al máximo"
-    },
-    {
-      "nivel": "Asesor",
-      "accion": "Análisis técnico",
-      "dedicacion": 0.139,
-      "importancia": 0.168,
-      "magnitud": "Ayudar al máximo"
-    },
-    {
-      "nivel": "Asesor",
-      "accion": "Redacción y proyección",
-      "dedicacion": 0.131,
-      "importancia": 0.118,
-      "magnitud": "Ayudar al máximo"
-    },
-    {
-      "nivel": "Asesor",
-      "accion": "Análisis jurídico",
-      "dedicacion": 0.111,
-      "importancia": 0.167,
-      "magnitud": "Ayudar al máximo"
-    },
-    {
-      "nivel": "Asesor",
-      "accion": "Conceptos para las reuniones",
-      "dedicacion": 0.1,
-      "importancia": 0.09,
-      "magnitud": "Ayudar"
-    },
-    {
-      "nivel": "Asesor",
-      "accion": "Verificación y seguimiento",
-      "dedicacion": 0.085,
-      "importancia": 0.077,
-      "magnitud": "Ayudar al máximo"
-    },
-    {
-      "nivel": "Asesor",
-      "accion": "Análisis de política",
-      "dedicacion": 0.075,
-      "importancia": 0.113,
-      "magnitud": "Ayudar al máximo"
-    },
-    {
-      "nivel": "Asesor",
-      "accion": "Análisis financiero",
-      "dedicacion": 0.073,
-      "importancia": 0.088,
-      "magnitud": "Ayudar al máximo"
-    },
-    {
-      "nivel": "Asesor",
-      "accion": "Estructuración contractual",
-      "dedicacion": 0.039,
-      "importancia": 0.047,
-      "magnitud": "Ayudar al máximo"
-    },
-    {
-      "nivel": "Asesor",
-      "accion": "Decisión y firma",
-      "dedicacion": 0.038,
-      "importancia": 0.057,
-      "magnitud": "Ayudar al máximo"
-    },
-    {
-      "nivel": "Asesor",
-      "accion": "Atención al usuario",
-      "dedicacion": 0.02,
-      "importancia": 0.012,
-      "magnitud": "Ayudar"
-    },
-    {
-      "nivel": "Profesional",
-      "accion": "Verificación y seguimiento",
-      "dedicacion": 0.152,
-      "importancia": 0.15,
-      "magnitud": "Ayudar al máximo"
-    },
-    {
-      "nivel": "Profesional",
-      "accion": "Análisis técnico",
-      "dedicacion": 0.116,
-      "importancia": 0.153,
-      "magnitud": "Ayudar al máximo"
-    },
-    {
-      "nivel": "Profesional",
-      "accion": "Análisis jurídico",
-      "dedicacion": 0.106,
-      "importancia": 0.174,
-      "magnitud": "Ayudar al máximo"
-    },
-    {
-      "nivel": "Profesional",
-      "accion": "Análisis financiero",
-      "dedicacion": 0.077,
-      "importancia": 0.102,
-      "magnitud": "Ayudar al máximo"
-    },
-    {
-      "nivel": "Profesional",
-      "accion": "Redacción y proyección",
-      "dedicacion": 0.072,
-      "importancia": 0.071,
-      "magnitud": "Ayudar al máximo"
-    },
-    {
-      "nivel": "Profesional",
-      "accion": "Estructuración contractual",
-      "dedicacion": 0.054,
-      "importancia": 0.071,
-      "magnitud": "Ayudar al máximo"
-    },
-    {
-      "nivel": "Profesional",
-      "accion": "Análisis de política",
-      "dedicacion": 0.036,
-      "importancia": 0.06,
-      "magnitud": "Ayudar al máximo"
-    },
-    {
-      "nivel": "Profesional",
-      "accion": "Construcción de matrices e indicadores",
-      "dedicacion": 0.032,
-      "importancia": 0.021,
-      "magnitud": "Reemplazar el llenado"
-    },
-    {
-      "nivel": "Profesional",
-      "accion": "Operación de sistemas",
-      "dedicacion": 0.03,
-      "importancia": 0.02,
-      "magnitud": "Reemplazar el soporte"
-    },
-    {
-      "nivel": "Profesional",
-      "accion": "Coordinación",
-      "dedicacion": 0.024,
-      "importancia": 0.024,
-      "magnitud": "Ayudar"
-    },
-    {
-      "nivel": "Profesional",
-      "accion": "Construcción de piezas e infografía",
-      "dedicacion": 0.023,
-      "importancia": 0.015,
-      "magnitud": "Ayudar"
-    },
-    {
-      "nivel": "Profesional",
-      "accion": "Diligencia logística",
-      "dedicacion": 0.013,
-      "importancia": 0.004,
-      "magnitud": "Reemplazar"
-    },
-    {
-      "nivel": "Técnico",
-      "accion": "Diligencia de archivo y agenda",
-      "dedicacion": 0.093,
-      "importancia": 0.038,
-      "magnitud": "Reemplazar"
-    },
-    {
-      "nivel": "Técnico",
-      "accion": "Verificación y seguimiento",
-      "dedicacion": 0.086,
-      "importancia": 0.105,
-      "magnitud": "Ayudar al máximo"
-    },
-    {
-      "nivel": "Técnico",
-      "accion": "Construcción de matrices",
-      "dedicacion": 0.086,
-      "importancia": 0.07,
-      "magnitud": "Reemplazar"
-    },
-    {
-      "nivel": "Técnico",
-      "accion": "Redacción y proyección",
-      "dedicacion": 0.083,
-      "importancia": 0.1,
-      "magnitud": "Ayudar al máximo"
-    },
-    {
-      "nivel": "Técnico",
-      "accion": "Diligencia logística",
-      "dedicacion": 0.078,
-      "importancia": 0.032,
-      "magnitud": "Reemplazar"
-    },
-    {
-      "nivel": "Técnico",
-      "accion": "Análisis técnico",
-      "dedicacion": 0.072,
-      "importancia": 0.116,
-      "magnitud": "Ayudar al máximo"
-    },
-    {
-      "nivel": "Técnico",
-      "accion": "Piezas e infografía",
-      "dedicacion": 0.027,
-      "importancia": 0.022,
-      "magnitud": "Ayudar"
-    },
-    {
-      "nivel": "Asistencial",
-      "accion": "Diligencia logística",
-      "dedicacion": 0.148,
-      "importancia": 0.071,
-      "magnitud": "Reemplazar, excepto conducción"
-    },
-    {
-      "nivel": "Asistencial",
-      "accion": "Diligencia de archivo y agenda",
-      "dedicacion": 0.135,
-      "importancia": 0.065,
-      "magnitud": "Reemplazar"
-    },
-    {
-      "nivel": "Asistencial",
-      "accion": "Redacción y proyección",
-      "dedicacion": 0.101,
-      "importancia": 0.145,
-      "magnitud": "Ayudar al máximo"
-    },
-    {
-      "nivel": "Asistencial",
-      "accion": "Verificación y seguimiento",
-      "dedicacion": 0.07,
-      "importancia": 0.1,
-      "magnitud": "Ayudar al máximo"
-    },
-    {
-      "nivel": "Asistencial",
-      "accion": "Atención y orientación",
-      "dedicacion": 0.051,
-      "importancia": 0.049,
-      "magnitud": "Reemplazar"
-    }
+    {"nivel": "Directivo", "accion": "Decisión, aprobación y firma", "dedicacion": 0.182, "importancia": 0.279, "magnitud": "Ayudar al máximo"},
+    {"nivel": "Directivo", "accion": "Análisis jurídico", "dedicacion": 0.124, "importancia": 0.189, "magnitud": "Ayudar al máximo"},
+    {"nivel": "Directivo", "accion": "Verificación y seguimiento", "dedicacion": 0.105, "importancia": 0.096, "magnitud": "Ayudar al máximo"},
+    {"nivel": "Directivo", "accion": "Redacción y proyección", "dedicacion": 0.089, "importancia": 0.081, "magnitud": "Ayudar al máximo"},
+    {"nivel": "Directivo", "accion": "Estructuración contractual", "dedicacion": 0.071, "importancia": 0.087, "magnitud": "Ayudar al máximo"},
+    {"nivel": "Directivo", "accion": "Análisis técnico", "dedicacion": 0.037, "importancia": 0.045, "magnitud": "Ayudar al máximo"},
+    {"nivel": "Directivo", "accion": "Coordinación y reuniones", "dedicacion": 0.031, "importancia": 0.028, "magnitud": "Ayudar"},
+    {"nivel": "Directivo", "accion": "Análisis de planeación", "dedicacion": 0.023, "importancia": 0.036, "magnitud": "Ayudar al máximo"},
+    {"nivel": "Asesor", "accion": "Análisis técnico", "dedicacion": 0.139, "importancia": 0.168, "magnitud": "Ayudar al máximo"},
+    {"nivel": "Asesor", "accion": "Redacción y proyección", "dedicacion": 0.131, "importancia": 0.118, "magnitud": "Ayudar al máximo"},
+    {"nivel": "Asesor", "accion": "Análisis jurídico", "dedicacion": 0.111, "importancia": 0.167, "magnitud": "Ayudar al máximo"},
+    {"nivel": "Asesor", "accion": "Conceptos para las reuniones", "dedicacion": 0.1, "importancia": 0.09, "magnitud": "Ayudar"},
+    {"nivel": "Asesor", "accion": "Verificación y seguimiento", "dedicacion": 0.085, "importancia": 0.077, "magnitud": "Ayudar al máximo"},
+    {"nivel": "Asesor", "accion": "Análisis de política", "dedicacion": 0.075, "importancia": 0.113, "magnitud": "Ayudar al máximo"},
+    {"nivel": "Asesor", "accion": "Análisis financiero", "dedicacion": 0.073, "importancia": 0.088, "magnitud": "Ayudar al máximo"},
+    {"nivel": "Asesor", "accion": "Estructuración contractual", "dedicacion": 0.039, "importancia": 0.047, "magnitud": "Ayudar al máximo"},
+    {"nivel": "Asesor", "accion": "Decisión y firma", "dedicacion": 0.038, "importancia": 0.057, "magnitud": "Ayudar al máximo"},
+    {"nivel": "Asesor", "accion": "Atención al usuario", "dedicacion": 0.02, "importancia": 0.012, "magnitud": "Ayudar"},
+    {"nivel": "Profesional", "accion": "Verificación y seguimiento", "dedicacion": 0.152, "importancia": 0.15, "magnitud": "Ayudar al máximo"},
+    {"nivel": "Profesional", "accion": "Análisis técnico", "dedicacion": 0.116, "importancia": 0.153, "magnitud": "Ayudar al máximo"},
+    {"nivel": "Profesional", "accion": "Análisis jurídico", "dedicacion": 0.106, "importancia": 0.174, "magnitud": "Ayudar al máximo"},
+    {"nivel": "Profesional", "accion": "Análisis financiero", "dedicacion": 0.077, "importancia": 0.102, "magnitud": "Ayudar al máximo"},
+    {"nivel": "Profesional", "accion": "Redacción y proyección", "dedicacion": 0.072, "importancia": 0.071, "magnitud": "Ayudar al máximo"},
+    {"nivel": "Profesional", "accion": "Estructuración contractual", "dedicacion": 0.054, "importancia": 0.071, "magnitud": "Ayudar al máximo"},
+    {"nivel": "Profesional", "accion": "Análisis de política", "dedicacion": 0.036, "importancia": 0.06, "magnitud": "Ayudar al máximo"},
+    {"nivel": "Profesional", "accion": "Construcción de matrices e indicadores", "dedicacion": 0.032, "importancia": 0.021, "magnitud": "Reemplazar el llenado"},
+    {"nivel": "Profesional", "accion": "Operación de sistemas", "dedicacion": 0.03, "importancia": 0.02, "magnitud": "Reemplazar el soporte"},
+    {"nivel": "Profesional", "accion": "Coordinación", "dedicacion": 0.024, "importancia": 0.024, "magnitud": "Ayudar"},
+    {"nivel": "Profesional", "accion": "Construcción de piezas e infografía", "dedicacion": 0.023, "importancia": 0.015, "magnitud": "Ayudar"},
+    {"nivel": "Profesional", "accion": "Diligencia logística", "dedicacion": 0.013, "importancia": 0.004, "magnitud": "Reemplazar"},
+    {"nivel": "Técnico", "accion": "Diligencia de archivo y agenda", "dedicacion": 0.093, "importancia": 0.038, "magnitud": "Reemplazar"},
+    {"nivel": "Técnico", "accion": "Verificación y seguimiento", "dedicacion": 0.086, "importancia": 0.105, "magnitud": "Ayudar al máximo"},
+    {"nivel": "Técnico", "accion": "Construcción de matrices", "dedicacion": 0.086, "importancia": 0.07, "magnitud": "Reemplazar"},
+    {"nivel": "Técnico", "accion": "Redacción y proyección", "dedicacion": 0.083, "importancia": 0.1, "magnitud": "Ayudar al máximo"},
+    {"nivel": "Técnico", "accion": "Diligencia logística", "dedicacion": 0.078, "importancia": 0.032, "magnitud": "Reemplazar"},
+    {"nivel": "Técnico", "accion": "Análisis técnico", "dedicacion": 0.072, "importancia": 0.116, "magnitud": "Ayudar al máximo"},
+    {"nivel": "Técnico", "accion": "Piezas e infografía", "dedicacion": 0.027, "importancia": 0.022, "magnitud": "Ayudar"},
+    {"nivel": "Asistencial", "accion": "Diligencia logística", "dedicacion": 0.148, "importancia": 0.071, "magnitud": "Reemplazar, excepto conducción"},
+    {"nivel": "Asistencial", "accion": "Diligencia de archivo y agenda", "dedicacion": 0.135, "importancia": 0.065, "magnitud": "Reemplazar"},
+    {"nivel": "Asistencial", "accion": "Redacción y proyección", "dedicacion": 0.101, "importancia": 0.145, "magnitud": "Ayudar al máximo"},
+    {"nivel": "Asistencial", "accion": "Verificación y seguimiento", "dedicacion": 0.07, "importancia": 0.1, "magnitud": "Ayudar al máximo"},
+    {"nivel": "Asistencial", "accion": "Atención y orientación", "dedicacion": 0.051, "importancia": 0.049, "magnitud": "Reemplazar"}
   ]
 }
