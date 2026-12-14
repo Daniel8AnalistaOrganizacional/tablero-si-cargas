@@ -1,0 +1,426 @@
+{
+  "titulo": "¿Te has preguntado qué hace un servidor público o un contratista, en detalle, en una entidad pública?",
+  "fuente": "Esta aplicación muestra el resultado de una investigación sobre una muestra de cargas laborales de entidades de la Rama Ejecutiva, del orden nacional y del territorial. El propósito es evidenciar, con fuentes oficiales, qué hacen en detalle los servidores públicos y los contratistas. También permite proponer cómo la Super Inteligencia podría asumir una parte amplia de ese trabajo, con mayor eficiencia y eficacia, y con menos costos y gastos que hoy no son necesarios. Ese menor gasto es el que puede explicar el ahorro fiscal.",
+  "niveles": [
+    {
+      "nombre": "Directivo",
+      "partes": [
+        {
+          "nombre": "Preparación que podría ser asumida por la Super Inteligencia",
+          "horas": 55,
+          "grupo": "si"
+        },
+        {
+          "nombre": "Decisión que permanece en el directivo",
+          "horas": 18,
+          "grupo": "servidor"
+        },
+        {
+          "nombre": "Horas que no hacen parte de las diez actividades de este nivel",
+          "horas": 27,
+          "grupo": "fuera"
+        }
+      ],
+      "conclusion": "El directivo conserva la firma. De cada 100 horas de la muestra del levantamiento de cargas, 55 son preparación y podrían ser asumidas por la Super Inteligencia. 18 son la decisión y permanecen en el cargo. 27 no hacen parte de las diez actividades de este nivel. Con ese apoyo, más trámites caben en menos cargos directivos. Dejan de pagarse la planta y los contratos que solo organizan la información. El empleo directivo no cuesta solo la asignación básica: también prima, vacaciones, cesantías, intereses, bonificaciones y aportes a salud y pensión. La superinteligencia no causa esos pagos."
+    },
+    {
+      "nombre": "Asesor",
+      "partes": [
+        {
+          "nombre": "Preparación que podría ser asumida por la Super Inteligencia",
+          "horas": 50,
+          "grupo": "si"
+        },
+        {
+          "nombre": "Tesis y demás juicio que permanece en el asesor",
+          "horas": 31,
+          "grupo": "servidor"
+        },
+        {
+          "nombre": "Horas que no hacen parte de las diez actividades de este nivel",
+          "horas": 19,
+          "grupo": "fuera"
+        }
+      ],
+      "conclusion": "De cada 100 horas del asesor, 50 son preparación y dejan de estar a cargo del servidor. 31 las sigue haciendo el asesor: la tesis y, además, la posición en la reunión, la calificación del hallazgo, la lectura de la cifra, la revisión del texto contractual y la verificación del acto antes de la firma del directivo. 19 no hacen parte de las diez actividades: apoyos sin un verbo claro, archivo y agenda, comunicación, talento humano y registros menores. El cargo de asesor se mantiene, con más conceptos por cargo y menos personal de apoyo."
+    },
+    {
+      "nombre": "Profesional",
+      "partes": [
+        {
+          "nombre": "Preparación que podría ser asumida por la Super Inteligencia",
+          "horas": 45,
+          "grupo": "si"
+        },
+        {
+          "nombre": "Conclusión que permanece en el profesional",
+          "horas": 28,
+          "grupo": "servidor"
+        },
+        {
+          "nombre": "Horas que no hacen parte de las doce actividades de este nivel",
+          "horas": 27,
+          "grupo": "fuera"
+        }
+      ],
+      "conclusion": "De cada 100 horas del profesional, 45 son preparación y dejan de estar a cargo del servidor. 28 las sigue haciendo: el hallazgo y la visita, la validación del método, la tesis jurídica, la defensa de la cifra, la frase que obliga a la entidad, la necesidad de la contratación, la alternativa del área y el enlace. 27 no hacen parte de las doce actividades. La planta profesional puede ser menor, con más estudios por cargo. No se reduce quien concluye."
+    },
+    {
+      "nombre": "Técnico",
+      "partes": [
+        {
+          "nombre": "Trabajo repetitivo que reemplaza la superinteligencia",
+          "horas": 42,
+          "grupo": "si"
+        },
+        {
+          "nombre": "Excepción, dato medido y daño físico",
+          "horas": 15,
+          "grupo": "servidor"
+        },
+        {
+          "nombre": "Horas que no justifican la planta técnica actual",
+          "horas": 43,
+          "grupo": "fuera"
+        }
+      ],
+      "conclusion": "De cada 100 horas del técnico, 42 son repetitivas y dejan de requerir un servidor. 15 exigen una persona: el documento que no cabe en la tabla de retención, la excepción de la lista, la fila que no cuadra, el dato medido, el daño físico y el arreglo que el manual no prevé. Esas 15 no alcanzan para sostener la planta actual. 43 no corresponden a ese número de cargos: son de otro nivel, apoyos sin verbo claro u otras tareas. El nivel se mantiene. El cargo que solo ejecuta el trabajo repetitivo puede no proveerse cuando quede vacante, y el contrato de esa tarea puede no renovarse."
+    },
+    {
+      "nombre": "Asistencial",
+      "partes": [
+        {
+          "nombre": "Trabajo repetitivo que reemplaza la superinteligencia",
+          "horas": 31,
+          "grupo": "si"
+        },
+        {
+          "nombre": "Aseo, conducción y recepción: pueden tercerizarse",
+          "horas": 10,
+          "grupo": "tercerizar"
+        },
+        {
+          "nombre": "Documento de excepción y ventanilla del derecho",
+          "horas": 9,
+          "grupo": "servidor"
+        },
+        {
+          "nombre": "Horas que no hacen parte de las cinco actividades de este nivel",
+          "horas": 50,
+          "grupo": "fuera"
+        }
+      ],
+      "conclusion": "De cada 100 horas del asistencial, 31 son repetitivas y dejan de requerir un servidor. De las 19 que exigen una persona, 10 son aseo, conducción y recepción, y pueden tercerizarse como servicio. 9 no conviene tercerizarlas: el documento que la tabla no resuelve y la ventanilla cuando el caso obliga a la entidad. 50 no hacen parte de las cinco actividades de este nivel. El empleo asistencial cuesta asignación, prestaciones y aportes. La superinteligencia no causa esos pagos. El gasto que permanece es el servicio físico y el cargo menor para la excepción. Ese cargo puede no proveerse de más cuando la vacante quede libre, y el contrato del trabajo repetitivo puede no renovarse."
+    }
+  ],
+  "actividades": [
+    {
+      "nivel": "Directivo",
+      "accion": "Decisión, aprobación y firma",
+      "dedicacion": 0.182,
+      "importancia": 0.279,
+      "magnitud": "Ayudar al máximo"
+    },
+    {
+      "nivel": "Directivo",
+      "accion": "Análisis jurídico",
+      "dedicacion": 0.124,
+      "importancia": 0.189,
+      "magnitud": "Ayudar al máximo"
+    },
+    {
+      "nivel": "Directivo",
+      "accion": "Verificación y seguimiento",
+      "dedicacion": 0.105,
+      "importancia": 0.096,
+      "magnitud": "Ayudar al máximo"
+    },
+    {
+      "nivel": "Directivo",
+      "accion": "Redacción y proyección",
+      "dedicacion": 0.089,
+      "importancia": 0.081,
+      "magnitud": "Ayudar al máximo"
+    },
+    {
+      "nivel": "Directivo",
+      "accion": "Estructuración contractual",
+      "dedicacion": 0.071,
+      "importancia": 0.087,
+      "magnitud": "Ayudar al máximo"
+    },
+    {
+      "nivel": "Directivo",
+      "accion": "Análisis financiero",
+      "dedicacion": 0.041,
+      "importancia": 0.05,
+      "magnitud": "Ayudar al máximo"
+    },
+    {
+      "nivel": "Directivo",
+      "accion": "Análisis técnico",
+      "dedicacion": 0.037,
+      "importancia": 0.045,
+      "magnitud": "Ayudar al máximo"
+    },
+    {
+      "nivel": "Directivo",
+      "accion": "Coordinación y reuniones",
+      "dedicacion": 0.031,
+      "importancia": 0.028,
+      "magnitud": "Ayudar"
+    },
+    {
+      "nivel": "Directivo",
+      "accion": "Atención al usuario",
+      "dedicacion": 0.028,
+      "importancia": 0.017,
+      "magnitud": "Ayudar"
+    },
+    {
+      "nivel": "Directivo",
+      "accion": "Análisis de planeación",
+      "dedicacion": 0.023,
+      "importancia": 0.036,
+      "magnitud": "Ayudar al máximo"
+    },
+    {
+      "nivel": "Asesor",
+      "accion": "Análisis técnico",
+      "dedicacion": 0.139,
+      "importancia": 0.168,
+      "magnitud": "Ayudar al máximo"
+    },
+    {
+      "nivel": "Asesor",
+      "accion": "Redacción y proyección",
+      "dedicacion": 0.131,
+      "importancia": 0.118,
+      "magnitud": "Ayudar al máximo"
+    },
+    {
+      "nivel": "Asesor",
+      "accion": "Análisis jurídico",
+      "dedicacion": 0.111,
+      "importancia": 0.167,
+      "magnitud": "Ayudar al máximo"
+    },
+    {
+      "nivel": "Asesor",
+      "accion": "Conceptos para las reuniones",
+      "dedicacion": 0.1,
+      "importancia": 0.09,
+      "magnitud": "Ayudar"
+    },
+    {
+      "nivel": "Asesor",
+      "accion": "Verificación y seguimiento",
+      "dedicacion": 0.085,
+      "importancia": 0.077,
+      "magnitud": "Ayudar al máximo"
+    },
+    {
+      "nivel": "Asesor",
+      "accion": "Análisis de política",
+      "dedicacion": 0.075,
+      "importancia": 0.113,
+      "magnitud": "Ayudar al máximo"
+    },
+    {
+      "nivel": "Asesor",
+      "accion": "Análisis financiero",
+      "dedicacion": 0.073,
+      "importancia": 0.088,
+      "magnitud": "Ayudar al máximo"
+    },
+    {
+      "nivel": "Asesor",
+      "accion": "Estructuración contractual",
+      "dedicacion": 0.039,
+      "importancia": 0.047,
+      "magnitud": "Ayudar al máximo"
+    },
+    {
+      "nivel": "Asesor",
+      "accion": "Decisión y firma",
+      "dedicacion": 0.038,
+      "importancia": 0.057,
+      "magnitud": "Ayudar al máximo"
+    },
+    {
+      "nivel": "Asesor",
+      "accion": "Atención al usuario",
+      "dedicacion": 0.02,
+      "importancia": 0.012,
+      "magnitud": "Ayudar"
+    },
+    {
+      "nivel": "Profesional",
+      "accion": "Verificación y seguimiento",
+      "dedicacion": 0.152,
+      "importancia": 0.15,
+      "magnitud": "Ayudar al máximo"
+    },
+    {
+      "nivel": "Profesional",
+      "accion": "Análisis técnico",
+      "dedicacion": 0.116,
+      "importancia": 0.153,
+      "magnitud": "Ayudar al máximo"
+    },
+    {
+      "nivel": "Profesional",
+      "accion": "Análisis jurídico",
+      "dedicacion": 0.106,
+      "importancia": 0.174,
+      "magnitud": "Ayudar al máximo"
+    },
+    {
+      "nivel": "Profesional",
+      "accion": "Análisis financiero",
+      "dedicacion": 0.077,
+      "importancia": 0.102,
+      "magnitud": "Ayudar al máximo"
+    },
+    {
+      "nivel": "Profesional",
+      "accion": "Redacción y proyección",
+      "dedicacion": 0.072,
+      "importancia": 0.071,
+      "magnitud": "Ayudar al máximo"
+    },
+    {
+      "nivel": "Profesional",
+      "accion": "Estructuración contractual",
+      "dedicacion": 0.054,
+      "importancia": 0.071,
+      "magnitud": "Ayudar al máximo"
+    },
+    {
+      "nivel": "Profesional",
+      "accion": "Análisis de política",
+      "dedicacion": 0.036,
+      "importancia": 0.06,
+      "magnitud": "Ayudar al máximo"
+    },
+    {
+      "nivel": "Profesional",
+      "accion": "Construcción de matrices e indicadores",
+      "dedicacion": 0.032,
+      "importancia": 0.021,
+      "magnitud": "Reemplazar el llenado"
+    },
+    {
+      "nivel": "Profesional",
+      "accion": "Operación de sistemas",
+      "dedicacion": 0.03,
+      "importancia": 0.02,
+      "magnitud": "Reemplazar el soporte"
+    },
+    {
+      "nivel": "Profesional",
+      "accion": "Coordinación",
+      "dedicacion": 0.024,
+      "importancia": 0.024,
+      "magnitud": "Ayudar"
+    },
+    {
+      "nivel": "Profesional",
+      "accion": "Construcción de piezas e infografía",
+      "dedicacion": 0.023,
+      "importancia": 0.015,
+      "magnitud": "Ayudar"
+    },
+    {
+      "nivel": "Profesional",
+      "accion": "Diligencia logística",
+      "dedicacion": 0.013,
+      "importancia": 0.004,
+      "magnitud": "Reemplazar"
+    },
+    {
+      "nivel": "Técnico",
+      "accion": "Diligencia de archivo y agenda",
+      "dedicacion": 0.093,
+      "importancia": 0.038,
+      "magnitud": "Reemplazar"
+    },
+    {
+      "nivel": "Técnico",
+      "accion": "Verificación y seguimiento",
+      "dedicacion": 0.086,
+      "importancia": 0.105,
+      "magnitud": "Ayudar al máximo"
+    },
+    {
+      "nivel": "Técnico",
+      "accion": "Construcción de matrices",
+      "dedicacion": 0.086,
+      "importancia": 0.07,
+      "magnitud": "Reemplazar"
+    },
+    {
+      "nivel": "Técnico",
+      "accion": "Redacción y proyección",
+      "dedicacion": 0.083,
+      "importancia": 0.1,
+      "magnitud": "Ayudar al máximo"
+    },
+    {
+      "nivel": "Técnico",
+      "accion": "Diligencia logística",
+      "dedicacion": 0.078,
+      "importancia": 0.032,
+      "magnitud": "Reemplazar"
+    },
+    {
+      "nivel": "Técnico",
+      "accion": "Análisis técnico",
+      "dedicacion": 0.072,
+      "importancia": 0.116,
+      "magnitud": "Ayudar al máximo"
+    },
+    {
+      "nivel": "Técnico",
+      "accion": "Piezas e infografía",
+      "dedicacion": 0.027,
+      "importancia": 0.022,
+      "magnitud": "Ayudar"
+    },
+    {
+      "nivel": "Asistencial",
+      "accion": "Diligencia logística",
+      "dedicacion": 0.148,
+      "importancia": 0.071,
+      "magnitud": "Reemplazar, excepto conducción"
+    },
+    {
+      "nivel": "Asistencial",
+      "accion": "Diligencia de archivo y agenda",
+      "dedicacion": 0.135,
+      "importancia": 0.065,
+      "magnitud": "Reemplazar"
+    },
+    {
+      "nivel": "Asistencial",
+      "accion": "Redacción y proyección",
+      "dedicacion": 0.101,
+      "importancia": 0.145,
+      "magnitud": "Ayudar al máximo"
+    },
+    {
+      "nivel": "Asistencial",
+      "accion": "Verificación y seguimiento",
+      "dedicacion": 0.07,
+      "importancia": 0.1,
+      "magnitud": "Ayudar al máximo"
+    },
+    {
+      "nivel": "Asistencial",
+      "accion": "Atención y orientación",
+      "dedicacion": 0.051,
+      "importancia": 0.049,
+      "magnitud": "Reemplazar"
+    }
+  ]
+}
